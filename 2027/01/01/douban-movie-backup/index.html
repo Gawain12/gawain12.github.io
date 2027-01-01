@@ -19,16 +19,16 @@
   <meta name="author" content="Gawain">
   <meta name="keywords" content="Share">
   
-    <meta name="description" content="之前写影格的时候提到过浏览器插件，漏说了一个功能。就算不用影格，拿它备份豆瓣的看过、想看也行。 起因也很简单。第一次把几千部电影导进来，等一阵倒也无所谓。过两天在豆瓣又标了两部，总不能为了这两部再把前面几千部导一遍吧……">
+    <meta name="description" content="在 Chrome 里备份豆瓣电影评分、短评和标记日期。只导出 CSV 可以不连接影格，想保留两边的观影记录再开启增量同步。">
 <meta property="og:type" content="article">
-<meta property="og:title" content="给影格插件加了个豆瓣同步，顺便可以导出 CSV">
+<meta property="og:title" content="豆瓣观影记录怎么导出？用影格插件把看过、想看和短评存成 CSV">
 <meta property="og:url" content="https://gawyn.de/2027/01/01/douban-movie-backup/index.html">
 <meta property="og:site_name" content="Gawain&#39;s notes">
-<meta property="og:description" content="之前写影格的时候提到过浏览器插件，漏说了一个功能。就算不用影格，拿它备份豆瓣的看过、想看也行。 起因也很简单。第一次把几千部电影导进来，等一阵倒也无所谓。过两天在豆瓣又标了两部，总不能为了这两部再把前面几千部导一遍吧……">
+<meta property="og:description" content="在 Chrome 里备份豆瓣电影评分、短评和标记日期。只导出 CSV 可以不连接影格，想保留两边的观影记录再开启增量同步。">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://gawyn.de/img/cinepersona/douban-sync.png">
 <meta property="article:published_time" content="2027-01-01T07:30:00.000Z">
-<meta property="article:modified_time" content="2027-01-01T09:04:20.753Z">
+<meta property="article:modified_time" content="2027-01-01T09:17:01.831Z">
 <meta property="article:author" content="Gawain">
 <meta property="article:tag" content="电影">
 <meta property="article:tag" content="豆瓣">
@@ -37,7 +37,7 @@
   
   
   
-  <title>给影格插件加了个豆瓣同步，顺便可以导出 CSV - Gawain&#39;s notes</title>
+  <title>豆瓣观影记录怎么导出？用影格插件把看过、想看和短评存成 CSV - Gawain&#39;s notes</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -243,7 +243,7 @@
       <div class="banner-text text-center fade-in-up">
         <div class="h2">
           
-            <span id="subtitle" data-typed-text="给影格插件加了个豆瓣同步，顺便可以导出 CSV"></span>
+            <span id="subtitle" data-typed-text="豆瓣观影记录怎么导出？用影格插件把看过、想看和短评存成 CSV"></span>
           
         </div>
 
@@ -266,7 +266,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          519 字
+          633 字
         
       </span>
     
@@ -277,7 +277,7 @@
         
         
         
-          5 分钟
+          6 分钟
         
       </span>
     
@@ -314,7 +314,7 @@
       <div class="container nopadding-x-md" id="board-ctn">
         <div id="board">
           <article class="post-content mx-auto">
-            <h1 id="seo-header">给影格插件加了个豆瓣同步，顺便可以导出 CSV</h1>
+            <h1 id="seo-header">豆瓣观影记录怎么导出？用影格插件把看过、想看和短评存成 CSV</h1>
             
               <p id="updated-time" class="note note-info" style="">
                 
@@ -327,17 +327,18 @@
             
               <div class="markdown-body">
                 
-                <p>之前写<a href="/2026/10/30/cinepersona/">影格</a>的时候提到过浏览器插件，漏说了一个功能。就算不用影格，拿它备份豆瓣的看过、想看也行。</p>
+                <p>如果哪天不用豆瓣了，想把这些年的评分和短评带走，能不能直接存成一个 Excel 能打开的文件？</p>
+<p>可以。我在<a href="/2026/10/30/cinepersona/">影格</a>的浏览器插件里加了个 CSV 导出。只想在自己电脑上留一份，看过和想看都能备份，不用注册影格。</p>
 <p>起因也很简单。第一次把几千部电影导进来，等一阵倒也无所谓。过两天在豆瓣又标了两部，总不能为了这两部再把前面几千部导一遍吧……</p>
 <span id="more"></span>
 
-<p><a target="_blank" rel="noopener" href="https://chromewebstore.google.com/detail/bhdoagpdnngjimkjbogcfjmjeglgbeaj">Chrome 商店</a>装好插件，在同一个浏览器里登录豆瓣，点插件中间的「豆瓣同步」。这个功能默认关着，第一次用要先启用，按浏览器提示授权。不用自己去开发者工具里扒 Cookie 了。</p>
+<h2 id="从豆瓣导出-CSV，先同步一次"><a href="#从豆瓣导出-CSV，先同步一次" class="headerlink" title="从豆瓣导出 CSV，先同步一次"></a>从豆瓣导出 CSV，先同步一次</h2><p>从 <a target="_blank" rel="noopener" href="https://chromewebstore.google.com/detail/bhdoagpdnngjimkjbogcfjmjeglgbeaj">Chrome 商店</a>装好插件，在同一个浏览器里登录豆瓣，打开插件的「数据工具」，启用「豆瓣连接器」，按浏览器提示授权。往下找「豆瓣同步与备份」。旧版的入口叫「豆瓣同步」，也就是下图中间那个标签。不用自己去开发者工具里扒 Cookie 了。</p>
 <p><img src="/img/cinepersona/douban-sync.png" srcset="/img/loading.gif" lazyload alt="插件里的豆瓣同步和 CSV 导出"></p>
-<p>平时就用图里一蓝一灰的两个按钮。</p>
+<p>图里「看过」412 部，「想看」70 部，加起来正好是下面的 482 条。第一次导出前可以先拿自己的数字对一下。</p>
 <p>点「同步最新豆瓣数据」，头一次会把以前标的往回翻一遍，存在浏览器里。以后还是点这个按钮，从最新一条往前找，连续碰到 10 条本地已经有的就停。所以如果你翻出几年前的一条短评改了两个字，别指望下次增量同步一定能扫到它。</p>
 <p>点「导出本地完整 CSV 备份」，导出来的是上次同步到本地的那份。刚在豆瓣标完电影的话，记得先点上面那个。文件里有豆瓣条目 ID、片名、年份、自己的评分、短评和标记时间。豆瓣的平均分和你打的分分开存，想统计自己给哪些片打分特别离谱，拿这两列相减就行。</p>
-<p>这里有个容易搞混的地方。图里显示「已连接影格」，只想存个文件的话可以不连。想继续在豆瓣打分，又想在<a target="_blank" rel="noopener" href="https://cinepersona.com/">影格</a>里看自己的观影记录，就连上账号，勾选允许写入影格。以后点同步，新标的电影就会一起带过去。方向是豆瓣到影格，在影格改分不会改到豆瓣。</p>
-<p>本地库跟着浏览器走，换电脑前还是导一份 CSV 出来吧。实在不想装插件，<a target="_blank" rel="noopener" href="https://cinepersona.com/guide">这里还有书签版</a>。</p>
+<h2 id="以后在豆瓣新标的电影，怎么同步到影格？"><a href="#以后在豆瓣新标的电影，怎么同步到影格？" class="headerlink" title="以后在豆瓣新标的电影，怎么同步到影格？"></a>以后在豆瓣新标的电影，怎么同步到影格？</h2><p>图里显示「已连接影格」，只想存个文件的话可以不连。想继续在豆瓣打分，又想在<a target="_blank" rel="noopener" href="https://cinepersona.com/">影格</a>里看自己的观影记录，就连上账号，勾选「同时写入影格云端」。以后点同步，新标的电影就会一起带过去。方向是豆瓣到影格，在影格改分不会改到豆瓣。</p>
+<p>本地库跟着浏览器走，换电脑前还是导一份 CSV 出来吧。实在不想装插件，<a target="_blank" rel="noopener" href="https://cinepersona.com/guide">用书签导出豆瓣记录的步骤在这里</a>。</p>
 
                 
               </div>
@@ -385,7 +386,7 @@
 
   <div class="license-box my-3">
     <div class="license-title">
-      <div>给影格插件加了个豆瓣同步，顺便可以导出 CSV</div>
+      <div>豆瓣观影记录怎么导出？用影格插件把看过、想看和短评存成 CSV</div>
       <div>https://gawyn.de/2027/01/01/douban-movie-backup/</div>
     </div>
     <div class="license-meta">
@@ -430,18 +431,12 @@
                   <article class="post-prev col-6">
                     
                     
-                      <a href="/2027/01/01/movie-rating-gaps/" title="《2012》和《歌舞青春》在豆瓣都比 IMDb 高了 2.1 分">
-                        <i class="iconfont icon-arrowleft"></i>
-                        <span class="hidden-mobile">《2012》和《歌舞青春》在豆瓣都比 IMDb 高了 2.1 分</span>
-                        <span class="visible-mobile">上一篇</span>
-                      </a>
-                    
                   </article>
                   <article class="post-next col-6">
                     
                     
-                      <a href="/2026/10/30/cinepersona/" title="从 RateYourDouban 到影格 CinePersona">
-                        <span class="hidden-mobile">从 RateYourDouban 到影格 CinePersona</span>
+                      <a href="/2027/01/01/movie-rating-gaps/" title="豆瓣和 IMDb 评分对比：《2012》和《歌舞青春》都差了 2.1 分">
+                        <span class="hidden-mobile">豆瓣和 IMDb 评分对比：《2012》和《歌舞青春》都差了 2.1 分</span>
                         <span class="visible-mobile">下一篇</span>
                         <i class="iconfont icon-arrowright"></i>
                       </a>

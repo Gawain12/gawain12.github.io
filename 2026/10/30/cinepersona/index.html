@@ -19,12 +19,12 @@
   <meta name="author" content="Gawain">
   <meta name="keywords" content="Share">
   
-    <meta name="description" content="最早写 RateYourDouban 的时候，想法很简单。平时都是我给电影打分，把这些年打过的分和写过的短评扔给大模型，看看它怎么评价我。 后来又给用 Letterboxd 和 IMDb 的朋友做了个英文版 RateMyCinema。这两个小工具有个共同的毛病，报告看完，笑一笑，截个图发给朋友，基本上也就用完了。 我倒是还想知道，过了一年再来，模型说我口味变了，到底是我变了，还是它换了套说辞？">
+    <meta name="description" content="从 RateYourDouban 到影格，我把豆瓣和 Letterboxd 的观影记录拿来做电影口味分析、对比影友评分，也给买了没看的蓝光碟留了个位置。">
 <meta property="og:type" content="article">
-<meta property="og:title" content="从 RateYourDouban 到影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写一个？">
+<meta property="og:title" content="影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写观影日记工具？">
 <meta property="og:url" content="https://gawyn.de/2026/10/30/cinepersona/index.html">
 <meta property="og:site_name" content="Gawain&#39;s notes">
-<meta property="og:description" content="最早写 RateYourDouban 的时候，想法很简单。平时都是我给电影打分，把这些年打过的分和写过的短评扔给大模型，看看它怎么评价我。 后来又给用 Letterboxd 和 IMDb 的朋友做了个英文版 RateMyCinema。这两个小工具有个共同的毛病，报告看完，笑一笑，截个图发给朋友，基本上也就用完了。 我倒是还想知道，过了一年再来，模型说我口味变了，到底是我变了，还是它换了套说辞？">
+<meta property="og:description" content="从 RateYourDouban 到影格，我把豆瓣和 Letterboxd 的观影记录拿来做电影口味分析、对比影友评分，也给买了没看的蓝光碟留了个位置。">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://gawyn.de/img/cinepersona/ext-film-zh.webp">
 <meta property="og:image" content="https://gawyn.de/img/cinepersona/phone-report-zh.webp">
@@ -32,7 +32,7 @@
 <meta property="og:image" content="https://gawyn.de/img/cinepersona/app-ticket-scan.webp">
 <meta property="og:image" content="https://gawyn.de/img/cinepersona/tonight-nas-preview.webp">
 <meta property="article:published_time" content="2026-10-30T02:00:00.000Z">
-<meta property="article:modified_time" content="2027-01-01T09:13:16.875Z">
+<meta property="article:modified_time" content="2027-01-01T09:17:46.793Z">
 <meta property="article:author" content="Gawain">
 <meta property="article:tag" content="电影">
 <meta property="article:tag" content="独立开发">
@@ -41,7 +41,7 @@
   
   
   
-  <title>从 RateYourDouban 到影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写一个？ - Gawain&#39;s notes</title>
+  <title>影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写观影日记工具？ - Gawain&#39;s notes</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -247,7 +247,7 @@
       <div class="banner-text text-center fade-in-up">
         <div class="h2">
           
-            <span id="subtitle" data-typed-text="从 RateYourDouban 到影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写一个？"></span>
+            <span id="subtitle" data-typed-text="影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写观影日记工具？"></span>
           
         </div>
 
@@ -281,7 +281,7 @@
         
         
         
-          12 分钟
+          13 分钟
         
       </span>
     
@@ -318,7 +318,7 @@
       <div class="container nopadding-x-md" id="board-ctn">
         <div id="board">
           <article class="post-content mx-auto">
-            <h1 id="seo-header">从 RateYourDouban 到影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写一个？</h1>
+            <h1 id="seo-header">影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写观影日记工具？</h1>
             
               <p id="updated-time" class="note note-info" style="">
                 
@@ -336,22 +336,22 @@
 <p>我倒是还想知道，过了一年再来，模型说我口味变了，到底是我变了，还是它换了套说辞？</p>
 <span id="more"></span>
 
-<h2 id="豆瓣还用不用？"><a href="#豆瓣还用不用？" class="headerlink" title="豆瓣还用不用？"></a>豆瓣还用不用？</h2><p>用啊。为了记个电影把用了这么多年的豆瓣搬空，再劝朋友们跟着搬一遍，想想就算了。</p>
+<h2 id="以前在豆瓣和-Letterboxd-记的电影怎么办？"><a href="#以前在豆瓣和-Letterboxd-记的电影怎么办？" class="headerlink" title="以前在豆瓣和 Letterboxd 记的电影怎么办？"></a>以前在豆瓣和 Letterboxd 记的电影怎么办？</h2><p>用啊。为了记个电影把用了这么多年的豆瓣搬空，再劝朋友们跟着搬一遍，想想就算了。</p>
 <p>要是单纯记日记，Letterboxd 也已经把<a target="_blank" rel="noopener" href="https://support.letterboxd.com/hc/en-us/articles/15178778774543-What-s-the-difference-between-marking-a-film-watched-and-logging-it">看过一部片和记下哪天看的</a>分得很清楚。给我一个空白的日记本，麻烦的是还得把以前那些年补上。</p>
-<p>所以写<a target="_blank" rel="noopener" href="https://cinepersona.com/">影格 CinePersona</a>先做的是导入。豆瓣的 CSV、Letterboxd 的导出包、IMDb 的评分文件，拿手头有的那份就行。以后还想在豆瓣标看过，可以用<a href="/2027/01/01/douban-movie-backup/">我写的浏览器插件</a>把新增的记录同步过来。家里用 Jellyfin、Emby、Plex 的也能接，具体步骤放在<a target="_blank" rel="noopener" href="https://cinepersona.com/guide">使用指南</a>里。</p>
+<p>所以写<a target="_blank" rel="noopener" href="https://cinepersona.com/">影格 CinePersona</a>先做的是导入。豆瓣的 CSV、Letterboxd 的导出包、IMDb 的评分文件，拿手头有的那份就行。以后还想在豆瓣标看过，可以用<a href="/2027/01/01/douban-movie-backup/">影格的豆瓣同步插件</a>把新增的记录同步过来。家里用 Jellyfin、Emby、Plex 的也能接，具体步骤放在<a target="_blank" rel="noopener" href="https://cinepersona.com/guide">影格的导入和自动打卡指南</a>里。</p>
 <p>拿《星际穿越》举个例子。浏览器里看到一半，点开插件，下面这行进度是播放器传过来的。片名认错了可以点海报旁边的「点击纠错」。要是拖到书架那场戏给朋友演示一下，看完就关，记得点「本次不打卡」。</p>
 <img src="https://gawyn.de/img/cinepersona/ext-film-zh.webp" srcset="/img/loading.gif" lazyload width="380" alt="浏览器插件识别到《星际穿越》，播放进度 42%，底部可取消这次打卡">
 
-<h2 id="给了五星，后来还看吗？"><a href="#给了五星，后来还看吗？" class="headerlink" title="给了五星，后来还看吗？"></a>给了五星，后来还看吗？</h2><p>假设两个人都给《花样年华》打了五星。一个人接着把王家卫的片子补完了，另一个人顺着张曼玉找到了《阮玲玉》和《甜蜜蜜》。只看那两颗头像下面的五星，完全看不出接下来两个人的片单能差多远。</p>
+<h2 id="做电影口味分析，光看五星够吗？"><a href="#做电影口味分析，光看五星够吗？" class="headerlink" title="做电影口味分析，光看五星够吗？"></a>做电影口味分析，光看五星够吗？</h2><p>假设两个人都给《花样年华》打了五星。一个人接着把王家卫的片子补完了，另一个人顺着张曼玉找到了《阮玲玉》和《甜蜜蜜》。只看那两颗头像下面的五星，完全看不出接下来两个人的片单能差多远。</p>
 <p>这是我后来做口味报告时觉得挺有意思的地方。把看片顺序也放进去，才有可能看出一个人是怎么从一部电影摸到下一部的。当然也可能刚好赶上电影节放回顾展，模型哪知道这个。</p>
 <p>影格里那张电影 DNA 雷达是按记录算出来的。另有一份大模型写的报告，会读评分、短评和看片的先后顺序。它说得像不像，可以回头翻翻自己的年报和历年的观影记录。比如它说你这两年迷上了老片，翻开一看，全是去年那一个月补的希区柯克，那就只信一半好了。</p>
 <p>下面这张是 App 里的报告示例。「追着诺兰跑十公里 IMAX，转身在安哲的雾里挑大师的刺」，这句我喜欢。上面还有个「时间旅行」，可以点进去按年份翻旧账。</p>
 <img src="https://gawyn.de/img/cinepersona/phone-report-zh.webp" srcset="/img/loading.gif" lazyload width="325" alt="影格 App 的画像报告示例，顶部可在 DNA 画像、时间旅行和画像报告之间切换">
 
-<h2 id="两个人有多合拍"><a href="#两个人有多合拍" class="headerlink" title="两个人有多合拍"></a>两个人有多合拍</h2><p>拿来跟朋友比也一样。两个人共同的五星翻两页就过去了，碰到一部我给五星、他给一星的，倒是很想当面问问他到底看的哪个版本。影友匹配里我特地把分歧最大的几部也列了出来。</p>
+<h2 id="和朋友对比电影评分，先看分歧最大的那部"><a href="#和朋友对比电影评分，先看分歧最大的那部" class="headerlink" title="和朋友对比电影评分，先看分歧最大的那部"></a>和朋友对比电影评分，先看分歧最大的那部</h2><p>拿来跟朋友比也一样。两个人共同的五星翻两页就过去了，碰到一部我给五星、他给一星的，倒是很想当面问问他到底看的哪个版本。影友匹配里我特地把分歧最大的几部也列了出来。</p>
 <p><img src="/img/cinepersona/match-zh.webp" srcset="/img/loading.gif" lazyload alt="匹配结果示例，双方给《控方证人》和《城市之光》打了满分，对《千与千寻》的看法却差了一大截"></p>
 <p>看最右边这张《千与千寻》，一个打了 9.5，一个打了 4。前面两部满分的可以先放放，我想听听这个 4 分是怎么回事。</p>
-<h2 id="买了，没看"><a href="#买了，没看" class="headerlink" title="买了，没看"></a>买了，没看</h2><p>还有个很小的功能，想看的电影也可以勾选「蓝光」。</p>
+<h2 id="重看、电影票根，还有买了没看的蓝光碟"><a href="#重看、电影票根，还有买了没看的蓝光碟" class="headerlink" title="重看、电影票根，还有买了没看的蓝光碟"></a>重看、电影票根，还有买了没看的蓝光碟</h2><p>还有个很小的功能，想看的电影也可以勾选「蓝光」。</p>
 <p>买碟和看碟是两回事。买回来就拆，拆了当天就看，这中间少说也能省出半年。</p>
 <p>比如前面那部《花样年华》，在家看过一次，重映又去电影院看了一次，后来收了碟。到这里是看了两遍，买了一张。哪天真把碟放完了，再记一次重看。去电影院那次可以用手机 App 扫一下票根，把影院、影厅和座位记下来。照片留在手机上。</p>
 <p>下面是扫完票的确认页。光搜「奥德赛」能出来好几部，还有一部拍摄花絮。先看看年份和海报，认错了就从下面换一部，最后再点「记为在影院看过」。</p>
@@ -412,7 +412,7 @@
 
   <div class="license-box my-3">
     <div class="license-title">
-      <div>从 RateYourDouban 到影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写一个？</div>
+      <div>影格 CinePersona：有了豆瓣和 Letterboxd，为什么还要自己写观影日记工具？</div>
       <div>https://gawyn.de/2026/10/30/cinepersona/</div>
     </div>
     <div class="license-meta">
@@ -457,9 +457,9 @@
                   <article class="post-prev col-6">
                     
                     
-                      <a href="/2027/01/01/douban-movie-backup/" title="给影格插件加了个豆瓣同步，顺便可以导出 CSV">
+                      <a href="/2027/01/01/movie-rating-gaps/" title="豆瓣和 IMDb 评分对比：《2012》和《歌舞青春》都差了 2.1 分">
                         <i class="iconfont icon-arrowleft"></i>
-                        <span class="hidden-mobile">给影格插件加了个豆瓣同步，顺便可以导出 CSV</span>
+                        <span class="hidden-mobile">豆瓣和 IMDb 评分对比：《2012》和《歌舞青春》都差了 2.1 分</span>
                         <span class="visible-mobile">上一篇</span>
                       </a>
                     
