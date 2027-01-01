@@ -34,7 +34,7 @@
 <meta property="og:image" content="https://gawyn.de/img/cinepersona/tonight-nas-preview.webp">
 <meta property="og:image" content="https://gawyn.de/img/cinepersona/tonight-web-zh.webp">
 <meta property="article:published_time" content="2026-10-30T02:00:00.000Z">
-<meta property="article:modified_time" content="2027-01-01T09:40:11.555Z">
+<meta property="article:modified_time" content="2027-01-01T10:03:26.594Z">
 <meta property="article:author" content="Gawain">
 <meta property="article:tag" content="电影">
 <meta property="article:tag" content="独立开发">
@@ -272,7 +272,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          1.9k 字
+          2.3k 字
         
       </span>
     
@@ -283,7 +283,7 @@
         
         
         
-          16 分钟
+          19 分钟
         
       </span>
     
@@ -325,7 +325,7 @@
               <p id="updated-time" class="note note-info" style="">
                 
                   
-                    本文最后更新于 2027年1月1日 下午
+                    本文最后更新于 2027年1月1日 晚上
                   
                 
               </p>
@@ -369,7 +369,14 @@
 <p>如果今天连找片源都懒得找，就把左边的「媒体库」从「不限」改成只看已入库的。下面换了个小片单，20 部想看，家里有 9 部。第一部《五至七时的克莱奥》旁边写着 Jellyfin 和 4K，第三部《特写》是 1080p。比起在电视上拿遥控器一个字一个字敲「克莱奥」，这两行小字对我挺有用。</p>
 <p><img src="/img/cinepersona/tonight-web-zh.webp" srcset="/img/loading.gif" lazyload alt="网页版从想看里选片，左边可筛片长和媒体库，右边显示 Jellyfin 已入库的版本"></p>
 <p>接 NAS 时有个地方容易绕晕。知道硬盘里<strong>有这部片</strong>，跟知道你<strong>看完了这部片</strong>，得分开处理。拿 Plex 举例，只想在选片时看到自己有哪些电影，在「设置 → 媒体库」填服务器地址就行。想让它看完自动打卡，还得配转发服务。Jellyfin 和 Emby 则有服务端插件，我把<a target="_blank" rel="noopener" href="https://cinepersona.com/sync#media-server">三种媒体库的接法</a>放在了一起。</p>
-<p>年底翻年报的时候，我倒挺想知道有多少电影是这么选出来的。</p>
+<h2 id="用-MCP-让-ChatGPT-或-Claude-翻翻我的片库"><a href="#用-MCP-让-ChatGPT-或-Claude-翻翻我的片库" class="headerlink" title="用 MCP 让 ChatGPT 或 Claude 翻翻我的片库"></a>用 MCP 让 ChatGPT 或 Claude 翻翻我的片库</h2><p>上图里有一行小字，说我给瓦尔达的《拾穗者》打过 9 分。看到这句我就想多问一句，瓦尔达还有哪些片子我下了没看？最好今晚能看完。</p>
+<p>每问一次都把观影记录和家里那堆文件名贴给 AI，想想就麻烦。我给影格写了个远程 MCP 接口，让支持它的 AI 客户端在我授权的范围里自己查。比如可以这么问：</p>
+<blockquote>
+<p>从我已经同步到影格的片库里，找找阿涅斯·瓦尔达导演、我还没标看过的电影。只留 100 分钟以内的，按片长排一下。没找到就告诉我，别拿片库外的来凑数。</p>
+</blockquote>
+<p>这里的「没看过」有个小漏洞。十年前在学校看的 DVD，要是一直没补记录，它可猜不出来。碰到这种情况，顺手补一条比跟 AI 争半天有用。</p>
+<p>想试的话，在支持远程 MCP 的客户端里添加 <code>https://cinepersona.com/mcp</code>，跳到影格登录，看看它申请读哪些数据。上面这个问题只要查询，留着「记录观影与想看」不勾就行。片库得先同步到影格，聊天框里不用贴 NAS 地址和密码。</p>
+<p>只读也意味着客户端能拿到查询结果，里面可能有你的评分、短评或收藏的片名。先看清授权页，只给用得上的权限。如果想让它代记，再单独开写入，记之前先核对片名、年份和分数。我把<a target="_blank" rel="noopener" href="https://cinepersona.com/open-api">连接步骤和能查的内容</a>放在了一页，不用了去「设置 → 开发者 API &#x2F; AI Agent」撤销授权。</p>
 <p>至于开头那个问题，我现在会先翻去年的记录，再看模型怎么说。要是它把连续看了十部一百分钟以内的片子解释成「偏爱紧凑的叙事」，那也可能只是那阵子下班太晚了。</p>
 <p><a target="_blank" rel="noopener" href="https://cinepersona.com/">影格网页版</a> · <a target="_blank" rel="noopener" href="https://cinepersona.com/en">English</a> · <a target="_blank" rel="noopener" href="https://cinepersona.com/mobile-app">手机 App</a></p>
 <hr>
