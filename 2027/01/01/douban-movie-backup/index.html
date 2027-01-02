@@ -26,14 +26,18 @@
 <meta property="og:site_name" content="Gawain&#39;s notes">
 <meta property="og:description" content="在 Chrome 里备份豆瓣电影评分、短评和标记日期。只导出 CSV 可以不连接影格，想保留两边的观影记录再开启增量同步。">
 <meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://gawyn.de/img/cinepersona/ext-douban-zh.webp">
 <meta property="og:image" content="https://gawyn.de/img/cinepersona/douban-sync.png">
+<meta property="og:image" content="https://gawyn.de/img/cinepersona/ext-lookup-zh.webp">
+<meta property="og:image" content="https://gawyn.de/img/cinepersona/ext-film-zh.webp">
+<meta property="og:image" content="https://gawyn.de/img/cinepersona/settings-masked.png">
 <meta property="article:published_time" content="2027-01-01T07:30:00.000Z">
-<meta property="article:modified_time" content="2027-01-01T09:17:01.831Z">
+<meta property="article:modified_time" content="2027-01-02T05:03:24.828Z">
 <meta property="article:author" content="Gawain">
 <meta property="article:tag" content="电影">
 <meta property="article:tag" content="豆瓣">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://gawyn.de/img/cinepersona/douban-sync.png">
+<meta name="twitter:image" content="https://gawyn.de/img/cinepersona/ext-douban-zh.webp">
   
   
   
@@ -266,7 +270,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          633 字
+          1.3k 字
         
       </span>
     
@@ -277,7 +281,7 @@
         
         
         
-          6 分钟
+          12 分钟
         
       </span>
     
@@ -319,7 +323,7 @@
               <p id="updated-time" class="note note-info" style="">
                 
                   
-                    本文最后更新于 2027年1月1日 下午
+                    本文最后更新于 2027年1月2日 下午
                   
                 
               </p>
@@ -327,18 +331,45 @@
             
               <div class="markdown-body">
                 
-                <p>如果哪天不用豆瓣了，想把这些年的评分和短评带走，能不能直接存成一个 Excel 能打开的文件？</p>
-<p>可以。我在<a href="/2026/10/30/cinepersona/">影格</a>的浏览器插件里加了个 CSV 导出。只想在自己电脑上留一份，看过和想看都能备份，不用注册影格。</p>
-<p>起因也很简单。第一次把几千部电影导进来，等一阵倒也无所谓。过两天在豆瓣又标了两部，总不能为了这两部再把前面几千部导一遍吧……</p>
+                <p>我想从豆瓣导出一张表，看看哪些电影我给了五星，豆瓣平均分却连七分都不到。点进自己的「看过」，按评分排个序，前几页全是五星。然后呢？挨个点开抄一遍？</p>
+<p>后来给<a href="/2026/10/30/cinepersona/">影格</a>写浏览器插件，顺手留了个导出 CSV 的按钮。现在这件事用 Excel 筛两列就能做。只想备份豆瓣的「看过」「想看」和短评，不用注册影格。</p>
 <span id="more"></span>
 
-<h2 id="从豆瓣导出-CSV，先同步一次"><a href="#从豆瓣导出-CSV，先同步一次" class="headerlink" title="从豆瓣导出 CSV，先同步一次"></a>从豆瓣导出 CSV，先同步一次</h2><p>从 <a target="_blank" rel="noopener" href="https://chromewebstore.google.com/detail/bhdoagpdnngjimkjbogcfjmjeglgbeaj">Chrome 商店</a>装好插件，在同一个浏览器里登录豆瓣，打开插件的「数据工具」，启用「豆瓣连接器」，按浏览器提示授权。往下找「豆瓣同步与备份」。旧版的入口叫「豆瓣同步」，也就是下图中间那个标签。不用自己去开发者工具里扒 Cookie 了。</p>
-<p><img src="/img/cinepersona/douban-sync.png" srcset="/img/loading.gif" lazyload alt="插件里的豆瓣同步和 CSV 导出"></p>
-<p>图里「看过」412 部，「想看」70 部，加起来正好是下面的 482 条。第一次导出前可以先拿自己的数字对一下。</p>
-<p>点「同步最新豆瓣数据」，头一次会把以前标的往回翻一遍，存在浏览器里。以后还是点这个按钮，从最新一条往前找，连续碰到 10 条本地已经有的就停。所以如果你翻出几年前的一条短评改了两个字，别指望下次增量同步一定能扫到它。</p>
-<p>点「导出本地完整 CSV 备份」，导出来的是上次同步到本地的那份。刚在豆瓣标完电影的话，记得先点上面那个。文件里有豆瓣条目 ID、片名、年份、自己的评分、短评和标记时间。豆瓣的平均分和你打的分分开存，想统计自己给哪些片打分特别离谱，拿这两列相减就行。</p>
-<h2 id="以后在豆瓣新标的电影，怎么同步到影格？"><a href="#以后在豆瓣新标的电影，怎么同步到影格？" class="headerlink" title="以后在豆瓣新标的电影，怎么同步到影格？"></a>以后在豆瓣新标的电影，怎么同步到影格？</h2><p>图里显示「已连接影格」，只想存个文件的话可以不连。想继续在豆瓣打分，又想在<a target="_blank" rel="noopener" href="https://cinepersona.com/">影格</a>里看自己的观影记录，就连上账号，勾选「同时写入影格云端」。以后点同步，新标的电影就会一起带过去。方向是豆瓣到影格，在影格改分不会改到豆瓣。</p>
-<p>本地库跟着浏览器走，换电脑前还是导一份 CSV 出来吧。实在不想装插件，<a target="_blank" rel="noopener" href="https://cinepersona.com/guide">用书签导出豆瓣记录的步骤在这里</a>。</p>
+<h2 id="先认准豆瓣账号"><a href="#先认准豆瓣账号" class="headerlink" title="先认准豆瓣账号"></a>先认准豆瓣账号</h2><p>在电脑上装好<a target="_blank" rel="noopener" href="https://chromewebstore.google.com/detail/bhdoagpdnngjimkjbogcfjmjeglgbeaj">影格 Chrome 扩展</a>，用同一个浏览器打开豆瓣电影，确认自己已经登录。右上角拼图里找到 CinePersona，点图钉固定一下，后面还会用到。</p>
+<p>打开插件，点中间的「数据工具」，启用「豆瓣连接器」，按提示授权。如果这里还写着「豆瓣同步」，那是旧版的叫法。先看头像旁边的昵称和豆瓣 ID，尤其是电脑上登过两个号的，别等半天才发现备份的是另一个人的片单。</p>
+<img src="https://gawyn.de/img/cinepersona/ext-douban-zh.webp" srcset="/img/loading.gif" lazyload width="355" alt="新版插件的数据工具页，顶部是豆瓣连接器开关，下方显示账号与会话状态">
+
+<p>这张图里「看过」已经有 291 部，底下却写着「上次同步：暂无记录」。这两个数字说的是两回事。前面是豆瓣账号的概况，下面才告诉你这台电脑有没有同步过。</p>
+<h2 id="蓝色按钮读豆瓣，灰色按钮存文件"><a href="#蓝色按钮读豆瓣，灰色按钮存文件" class="headerlink" title="蓝色按钮读豆瓣，灰色按钮存文件"></a>蓝色按钮读豆瓣，灰色按钮存文件</h2><p>往下找「豆瓣同步与备份」。如果只想导出，先别勾「同时写入影格云端」。点「同步最新豆瓣数据」，等同步完成，再点「导出本地完整 CSV 备份」。</p>
+<img src="https://gawyn.de/img/cinepersona/douban-sync.png" srcset="/img/loading.gif" lazyload width="355" alt="旧版同步完成示例，412 部看过、70 部想看，本地共 482 条，下方是同步和导出按钮">
+
+<p>这是旧版的另一份示例。412 部看过加 70 部想看，本地一共 482 条。灰色按钮只管把本地这份存成文件。昨天刚写的短评没在文件里，先看看上次同步是不是前天，别连着点三次导出。</p>
+<p>第一次同步要从头建本地库。以后从最新的标记往回找，每个分类连续碰到 10 条已经存过的就停。代价是你上周回头改了五年前的短评，这次未必能扫到。拿来做长期备份的话，我会把每次导出的文件按日期分开存，尤其是换电脑或清浏览器数据之前。</p>
+<h2 id="找出我给五星、豆瓣不到七分的电影"><a href="#找出我给五星、豆瓣不到七分的电影" class="headerlink" title="找出我给五星、豆瓣不到七分的电影"></a>找出我给五星、豆瓣不到七分的电影</h2><p>把原件留着，复制一份用 Excel 或 Numbers 打开。下面按插件原始列顺序来，别先删列。</p>
+<ol>
+<li>A 列 <code>Category</code> 选 <code>Done</code>，这是看过。<code>Mark</code> 是想看。只想看电影，顺便检查 C 列 <code>Type</code>。</li>
+<li>L 列 <code>Your Rating</code> 选 10。这里已经换成十分制，豆瓣四星会导成 8，五星是 10。</li>
+<li>J 列 <code>Douban Rating</code> 筛小于 7 的数字，去掉空白。D 列是片名，M 列 <code>Your Comment</code> 是当时写的短评。</li>
+</ol>
+<p>想把分歧从大到小排一下，在 O1 填「我比豆瓣多打几分」，O2 填下面这行，往下填充。最好在筛选前就填好。</p>
+<figure class="highlight excel"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs excel">=<span class="hljs-built_in">IF</span>(<span class="hljs-built_in">COUNT</span>(<span class="hljs-symbol">J2</span>,<span class="hljs-symbol">L2</span>)=<span class="hljs-number">2</span>,<span class="hljs-built_in">ROUND</span>(<span class="hljs-symbol">L2</span>-<span class="hljs-symbol">J2</span>,<span class="hljs-number">1</span>),<span class="hljs-string">&quot;&quot;</span>)<br></code></pre></td></tr></table></figure>
+
+<p>举个虚构的例子，一部片我打 10，豆瓣 6.4，结果就是 3.6。倒过来排，还能找出一批大家喜欢、我没看进去的片子。公式算出来全是空白，先检查这两列有没有被表格软件当成文本。</p>
+<p>有两个地方容易数错。短评里可以换行，拿文本编辑器数行数不准。要是文件末尾有 <code>=== TOP 10 MOVIES ===</code>，那下面是另一张小表，别把它也算进「看过」。筛 A 列的好处就在这儿。</p>
+<h2 id="只导出过一次，以后还能同步到影格吗？"><a href="#只导出过一次，以后还能同步到影格吗？" class="headerlink" title="只导出过一次，以后还能同步到影格吗？"></a>只导出过一次，以后还能同步到影格吗？</h2><p>可以。先连好自己的影格账号，勾选「同时写入影格云端」，点同步，再确认这次写入。<strong>这个勾只管这一次。</strong> 下次想同步到云端，还得重新勾选。</p>
+<p>如果你前几次一直只在本地备份，今天刚在豆瓣多标了一部，第一次开云端写入时，之前积下来还没传给这个影格账号的记录也可能一起传过去。确认前先想清楚要不要把旧短评也带过去。在影格改分不会回写豆瓣。</p>
+<p>不想装扩展，或者手里已经有导出文件，可以直接走<a target="_blank" rel="noopener" href="https://cinepersona.com/guide">影格导入指南里的书签和文件上传</a>。</p>
+<h2 id="备份完，平时还用它干什么？"><a href="#备份完，平时还用它干什么？" class="headerlink" title="备份完，平时还用它干什么？"></a>备份完，平时还用它干什么？</h2><p>找电影的时候我经常开着好几个同名条目。比如在豆瓣打开《肖申克的救赎》，再点插件的「当前观影」，卡片上会显示识别到的来源和条目编号。核对海报、年份，点「在 CinePersona 查看」就能过去，不用再复制片名搜一次。</p>
+<img src="https://gawyn.de/img/cinepersona/ext-lookup-zh.webp" srcset="/img/loading.gif" lazyload width="355" alt="插件在豆瓣条目页识别到 1994 年的《肖申克的救赎》，可直达影格">
+
+<p>在支持的播放页打开同一个标签，显示的就是播放器进度了。下面这部《星际穿越》播到 42%，离自动打卡还早。片名不对点「点击纠错」，只想给人放一段对接戏就点「本次不打卡」。</p>
+<img src="https://gawyn.de/img/cinepersona/ext-film-zh.webp" srcset="/img/loading.gif" lazyload width="355" alt="当前观影页显示片名、播放进度、评分、纠错和本次不打卡按钮">
+
+<p>最后去「偏好设置」看一眼打卡时机。习惯跳片尾的，可以选 80% 或 90%。想看到最后一秒才记，就选「播放完全结束时」。</p>
+<img src="https://gawyn.de/img/cinepersona/settings-masked.png" srcset="/img/loading.gif" lazyload width="355" alt="偏好设置里的打卡时机，下拉框当前选中播放达 80% 时">
+
+<p>有个容易选错的地方，「达到 80% 后静默入库」还是会记一条。只想安安静静备份豆瓣、不打算记录网页播放的话，把自动打卡开关关掉。</p>
+<p><a target="_blank" rel="noopener" href="https://github.com/cinepersona/cinepersona-extension">插件源码和支持的平台</a> · <a target="_blank" rel="noopener" href="https://cinepersona.com/sync">影格的播放器与媒体库设置</a></p>
 
                 
               </div>
